@@ -1,10 +1,18 @@
-const prompt = require("prompt-sync")();
-module.exports = function () {
+// OPÇÃO 1 - Média de pesos
+if (opcaoEscolhida === 1) {
+
     let soma = 0;
+
     for (let i = 1; i <= 5; i++) {
-        const peso = Number(prompt(`Digite o peso da pessoa ${i}: `));
+
+        let peso = Number(prompt("Digite o peso da pessoa " + i + ":"));
+
         soma += peso;
+
     }
-    const media = soma / 5;
-    console.log(`A média dos pesos é: ${media}`);
-};
+
+    let media = soma / 5;
+
+    alert("A média dos pesos é: " + media);
+
+}
